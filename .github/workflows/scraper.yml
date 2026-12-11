@@ -69,7 +69,7 @@ jobs:
       - name: Checkout DATA repository
         uses: actions/checkout@v4
         with:
-          repository: hub-google/TICKET2-DATA
+          repository: lab-google/TICKET2-DATA
           ssh-key: ${{ secrets.DATA_REPO_DEPLOY_KEY }}
           path: data_repo
         
